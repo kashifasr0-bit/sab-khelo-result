@@ -1,0 +1,41 @@
+
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+<div class="section-head">
+<h1>Admin Panel</h1>
+<a href="{{ url_for('logout') }}">Logout</a>
+</div>
+<h2>नया रिजल्ट डालें</h2>
+<form method="post" action="{{ url_for('add_result') }}">
+<label>0 से 9 तक नंबर चुनें</label>
+<div class="number-grid">
+{% for n in range(10) %}
+<label class="number-option">
+<input type="radio" name="number" value="{{ n }}" required>
+<span>{{ n }}</span>
+</label>
+{% endfor %}
+</div>
+<label>नोट (वैकल्पिक)</label>
+<input name="note" maxlength="120" placeholder="जैसे: शाम का रिजल्ट">
+<button>रिजल्ट प्रकाशित करें</button>
+</form>
+</section>
+<section class="panel">
+<h2>हाल के रिजल्ट</h2>
+{% for item in results %}
+<div class="admin-row">
+<div>
+<strong>{{ item.number }}</strong>
+<span class="small-date">{{ item.created_at.strftime('%d-%m-%Y %I:%M %p') }} UTC</span>
+</div>
+<form method="post" action="{{ url_for('delete_result', result_id=item.id) }}" onsubmit="return confirm('क्या यह रिजल्ट हटाना है?')">
+<button class="danger">हटाएँ</button>
+</form>
+</div>
+{% else %}
+<p class="muted">अभी कोई रिजल्ट नहीं है।</p>
+{% endfor %}
+</section>
+{% endblock %}
