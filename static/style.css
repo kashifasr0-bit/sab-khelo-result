@@ -1,0 +1,34 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5fa;color:#182033;font-family:Arial,sans-serif}
+header{background:linear-gradient(120deg,#101c45,#263e91);color:white;padding:24px 18px;text-align:center}
+.brand{font-size:25px;font-weight:900;letter-spacing:1px}
+.brand span{color:#ffd44d}
+.tag{margin-top:7px;color:#dbe4ff}
+main{max-width:720px;margin:24px auto;padding:0 14px}
+.hero,.panel{background:white;border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 8px 28px #1c2c5510}
+.hero{text-align:center;background:linear-gradient(160deg,#fff,#f0f4ff)}
+.eyebrow{font-size:12px;letter-spacing:2px;color:#6576a8;font-weight:bold}
+.hero h1{font-size:25px}
+.digit{display:grid;place-items:center;width:132px;height:132px;margin:12px auto;border-radius:28px;background:linear-gradient(145deg,#1e9b67,#08794b);color:white;font-size:76px;font-weight:900}
+.date,.muted,.small-date{color:#75809a;font-size:13px}
+.empty{padding:30px;color:#7b8499}
+.section-head{display:flex;align-items:center;justify-content:space-between}
+.history-row,.admin-row{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px solid #edf0f6}
+.history-row strong,.admin-row strong{font-size:22px;color:#08794b}
+.admin-link{text-align:center;margin:22px}
+a{color:#3156b7;text-decoration:none}
+label{display:block;font-weight:600;margin:14px 0 8px}
+input[type=password],input[name=note]{width:100%;padding:13px;border:1px solid #d9deea;border-radius:10px;font-size:16px}
+button{border:0;background:#1e8d61;color:white;padding:13px 18px;border-radius:10px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:14px;width:100%}
+.number-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.number-option{margin:0}
+.number-option input{position:absolute;opacity:0}
+.number-option span{display:grid;place-items:center;background:#f0f3fa;border:2px solid transparent;border-radius:10px;height:52px;font-size:22px;font-weight:bold}
+.number-option input:checked+span{background:#e0f5e9;border-color:#16945e;color:#08794b}
+.admin-row form{margin:0}
+.admin-row .danger{width:auto;background:#fff0f0;color:#ba3333;padding:9px 12px;font-size:13px}
+.notice{background:#e6f6ed;color:#12683e;border-radius:10px;padding:12px;margin-bottom:15px}
+.narrow{max-width:430px;margin:30px auto}
+footer{text-align:center;color:#8a93a7;font-size:12px;padding:18px}
+       
