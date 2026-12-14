@@ -1,0 +1,15 @@
+
+{% extends "base.html" %}
+{% block content %}
+<section class="panel narrow">
+<h1>Admin Login</h1>
+<form method="post">
+<label>Admin Password</label>
+<input type="password" name="password" required autocomplete="current-password">
+<button>Login</button>
+</form>
+<p class="muted">
+<a href="{{ url_for('home') }}">वापस वेबसाइट पर जाएँ</a>
+</p>
+</section>
+{% endblock %}
