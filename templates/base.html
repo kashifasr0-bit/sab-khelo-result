@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sab Khelo Sab Jeeto</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+<div class="brand">SAB KHELO <span>SAB JEETO</span></div>
+<div class="tag">0 से 9 तक नंबर रिजल्ट</div>
+</header>
+<main>
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+<div class="notice">
+{% for message in messages %}{{ message }}{% endfor %}
+</div>
+{% endif %}
+{% endwith %}
+{% block content %}{% endblock %}
+</main>
+<footer>यह वेबसाइट केवल रिजल्ट प्रकाशित करने के लिए है।</footer>
+</body>
+</html>
